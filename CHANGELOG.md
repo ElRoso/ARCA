@@ -4,7 +4,7 @@ Todos los cambios notables a este proyecto se documentan acá.
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
-## [Unreleased]
+## [4.1.1] — 2026-12-15
 
 ### Security
 
