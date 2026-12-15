@@ -6,6 +6,10 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y 
 
 ## [Unreleased]
 
+### Security
+
+- Se fija `Microsoft.Bcl.Cryptography` en 10.0.16 para corregir la vulnerabilidad de denegación de servicio [GHSA-jhxf-6qff-p2jg](https://github.com/advisories/GHSA-jhxf-6qff-p2jg).
+
 ## [4.1.0] — 2026-11-16
 
 ### Changed
